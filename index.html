@@ -6,7 +6,7 @@
 html,body{margin:0;height:100%;background:#241630;color:#f4ecde;font:500 18px/1.4 Pix,system-ui,sans-serif}
 form{min-height:100dvh;box-sizing:border-box;padding:24px;display:grid;place-content:center;justify-items:center;gap:18px;text-align:center}
 form svg{width:104px}form path{fill:#e8325a}form p{margin:0;min-height:1.4em;max-width:300px}label{font-size:22px}
-input{box-sizing:border-box;width:min(80vw,320px);height:56px;border:4px solid #f4ecde;background:#382642;color:#fff;font:inherit;font-size:20px;text-align:center;border-radius:0;outline-offset:3px}
+#k{box-sizing:border-box;width:min(80vw,320px);height:56px;border:4px solid #f4ecde;background:#382642;color:#fff;font:inherit;font-size:20px;text-align:center;border-radius:0;outline-offset:3px}
 form button{width:min(80vw,320px);height:56px;border:0;border-bottom:5px solid #a3173a;background:#e8325a;color:#fff;font:inherit;font-size:20px;cursor:pointer}
 form button:disabled{opacity:.6}:focus-visible{outline:3px solid #ffcb3d}
 #pg{width:min(80vw,320px);height:18px;border:4px solid #f4ecde;box-sizing:border-box;visibility:hidden}#pg i{display:block;height:100%;width:0;background:#ffcb3d}
@@ -14,7 +14,7 @@ form button:disabled{opacity:.6}:focus-visible{outline:3px solid #ffcb3d}
 <form id="f"><svg viewBox="0 0 13 12" aria-hidden="true"><path d="M2 0h3v1h1v1h1V1h1V0h3v1h1v1h1v4h-1v1h-1v1h-1v1H9v1H8v1H7v1H6v-1H5v-1H4V9H3V8H2V7H1V6H0V2h1V1h1z"/></svg>
 <label for="k">Digite a senha para jogar</label><input id="k" type="password" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="go" required><button>Entrar</button><div id="pg"><i></i></div><p id="m" role="status"></p></form>
 <script>
-{const E={"salt": "OIZGQq/DyybdwIKuGjEOug==", "it": 600000, "chk": "1my6qB+bIgW31cGd7+jWQU2yf7+kYTIRrimoRYWk", "f": {"app": [["d/84971d94170c.bin", 15349990]], "video": [["d/8211f9744926.bin", 8388636], ["d/48de712fd93e.bin", 8388636], ["d/97d5bfc378cf.bin", 8388636], ["d/fae80fd9d1ef.bin", 500402]]}},f=document.getElementById('f'),m=document.getElementById('m'),pg=document.getElementById('pg');let key;const D=window.D||{};
+{const E={"salt": "OjJxISyU4KUJszEezaH9qA==", "it": 600000, "chk": "/2HnRLwo3THq1rUUpBzHWVDKyE1MoefYCu2Ucjg7", "f": {"app": [["d/c3d4d27ba81d.bin", 15352443]], "video": [["d/c8d829ea0968.bin", 8388636], ["d/c8dfe7b27cf0.bin", 8388636], ["d/571ee30dab62.bin", 8388636], ["d/00bba1e050f9.bin", 500402]]}},f=document.getElementById('f'),m=document.getElementById('m'),pg=document.getElementById('pg');let key;const D=window.D||{};
 const un=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
 let T=window.T||location.hash.slice(1);try{T?localStorage.p2t=T:T=localStorage.p2t||''}catch{}
 if(!T)m.textContent='Abra pelo link completo que você recebeu.';
